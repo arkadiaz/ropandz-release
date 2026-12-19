@@ -2,8 +2,8 @@
   "version": "3.8",
   "rollout": false,
   "url": "https://github.com/arkadiaz/ropandz-release/releases/download/v3.8/ROPandz-v3.8-win64.zip",
-  "sha256": "c6c42b1a6c3ea545dc0cafb803b6a5c2a65965222fd649d291377cad4af075aa",
-  "size": 449763841,
+  "sha256": "78ba537b1e88913ea514bf2ced5d3e5ee15ef97ece768846df4e1ed486d17af3",
+  "size": 449771175,
   "min_version": "3.0",
-  "notes": "v3.8: pilih exe Roblox dari proses yang SUDAH jalan (versi wajib sama; beda versi = client baru memicu updater yang membunuh semua instance), fallback exe termuda semua lokasi + log daftar versi terpasang; watchdog 1s buang ROBLOX_singletonEvent yang dibikin ulang client; log guard tidak lagi 'event=GAGAL'."
+  "notes": "v3.8 (build ulang, fix startup): class Clicker/Client/AfkGuard kehapus di build sebelumnya -> app mati NameError sebelum window. Sekarang: find_roblox_exe pakai exe dari client yang sudah jalan + log semua versi terpasang, watchdog event 1s, log guard event=dikelola per-client."
 }
