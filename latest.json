@@ -1,9 +1,9 @@
 {
-  "version": "3.8",
+  "version": "3.9",
   "rollout": false,
-  "url": "https://github.com/arkadiaz/ropandz-release/releases/download/v3.8/ROPandz-v3.8-win64.zip",
-  "sha256": "78ba537b1e88913ea514bf2ced5d3e5ee15ef97ece768846df4e1ed486d17af3",
-  "size": 449771175,
+  "url": "https://github.com/arkadiaz/ropandz-release/releases/download/v3.9/ROPandz-v3.9-win64.zip",
+  "sha256": "dd0fb11ecbddfa8f503c8a5ec9e16bb672e08303d9202cd032ae52dbf4cf6327",
+  "size": 449762177,
   "min_version": "3.0",
-  "notes": "v3.8 (build ulang, fix startup): class Clicker/Client/AfkGuard kehapus di build sebelumnya -> app mati NameError sebelum window. Sekarang: find_roblox_exe pakai exe dari client yang sudah jalan + log semua versi terpasang, watchdog event 1s, log guard event=dikelola per-client."
+  "notes": "v3.9 multi-instance DIPERBAIKI sesuai MultiRoblox: nama ROBLOX_singletonEvent diisi objek MUTEX (type collision) + ROBLOX_singletonMutex dipegang app; CreateEvent milik client gagal -> client jalan sendiri, tidak handoff/nimpa. Mekanisme tutup-handle di dalam client & watchdog dibuang (itu yang bikin client mati). Launch pakai -app + cwd folder versi. Lisensi: close dialog tanpa key = app keluar (bukan lanjut dashboard)."
 }
