@@ -2,8 +2,8 @@
   "version": "3.5",
   "rollout": false,
   "url": "https://github.com/arkadiaz/ropandz-release/releases/download/v3.5/ROPandz-v3.5-win64.zip",
-  "sha256": "0f28dcea15c8a4bc13fd925c55a16cbd01d578c40f0751ba4f20322827b83b6f",
-  "size": 449765937,
+  "sha256": "7994f675745c9ca6f88454a959d749813514e871e0487a4f7f4d0d960c4343ee",
+  "size": 449766205,
   "min_version": "3.0",
-  "notes": "Fix multi-instance: gerbangnya ROBLOX_singletonEvent (bukan mutex). Event ditutup di tiap client yang jalan (DuplicateHandle DUPLICATE_CLOSE_SOURCE); app cuma pegang mutex tanpa ownership. Launch ke-3 tidak lagi nimpa window akun lain."
+  "notes": "Fix multi-instance #2: gerbang = ROBLOX_singletonEvent. Tiap launch: event di-reset + guard 90s + handle event di semua client ditutup (DuplicateHandle CLOSE_SOURCE), client baru di-strip event-nya; mutex tetap dipegang app ala RoMulti. Client yang keluar <6s dideteksi dgn pesan jelas."
 }
