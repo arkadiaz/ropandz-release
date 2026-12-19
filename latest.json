@@ -1,9 +1,9 @@
 {
-  "version": "3.7",
+  "version": "3.8",
   "rollout": false,
-  "url": "https://github.com/arkadiaz/ropandz-release/releases/download/v3.7/ROPandz-v3.7-win64.zip",
-  "sha256": "f5d76bcd37dcb32f6c178fd7b6e122b11ad43e67539e6d238c199eacdb476879",
-  "size": 449769084,
+  "url": "https://github.com/arkadiaz/ropandz-release/releases/download/v3.8/ROPandz-v3.8-win64.zip",
+  "sha256": "c6c42b1a6c3ea545dc0cafb803b6a5c2a65965222fd649d291377cad4af075aa",
+  "size": 449763841,
   "min_version": "3.0",
-  "notes": "v3.7: find_roblox_exe cek LOCALAPPDATA + resolve ulang tiap launch + log path; cek Roblox luar tidak menolak child/relaunch internal client; build dari folder install yang di-update."
+  "notes": "v3.8: pilih exe Roblox dari proses yang SUDAH jalan (versi wajib sama; beda versi = client baru memicu updater yang membunuh semua instance), fallback exe termuda semua lokasi + log daftar versi terpasang; watchdog 1s buang ROBLOX_singletonEvent yang dibikin ulang client; log guard tidak lagi 'event=GAGAL'."
 }
