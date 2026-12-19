@@ -1,6 +1,6 @@
 {
-  "version": "3.4",
-  "rollout": false,
+  "version": "3.5",
+  "rollout": true,
   "url": "https://github.com/arkadiaz/ropandz-release/releases/download/v3.4/ROPandz-v3.4-win64.zip",
   "sha256": "3856615bde72c83b4c90eb07e478ff443e788ce64d44a82079cc81434484fb03",
   "size": 449755339,
