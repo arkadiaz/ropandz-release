@@ -1,9 +1,9 @@
 {
-  "version": "3.5",
+  "version": "3.6",
   "rollout": false,
-  "url": "https://github.com/arkadiaz/ropandz-release/releases/download/v3.5/ROPandz-v3.5-win64.zip",
-  "sha256": "7994f675745c9ca6f88454a959d749813514e871e0487a4f7f4d0d960c4343ee",
-  "size": 449766205,
+  "url": "https://github.com/arkadiaz/ropandz-release/releases/download/v3.6/ROPandz-v3.6-win64.zip",
+  "sha256": "f47be0d3397c648bad2e7b11c40687c7e157794fab6e9f96369323cfecfde93e",
+  "size": 449767520,
   "min_version": "3.0",
-  "notes": "Fix multi-instance #2: gerbang = ROBLOX_singletonEvent. Tiap launch: event di-reset + guard 90s + handle event di semua client ditutup (DuplicateHandle CLOSE_SOURCE), client baru di-strip event-nya; mutex tetap dipegang app ala RoMulti. Client yang keluar <6s dideteksi dgn pesan jelas."
+  "notes": "v3.6 multi-instance: app pegang ROBLOX_singletonMutex saja (event TIDAK dibuat app lagi) supaya handle event di client bisa benar-benar mati; close_singleton_event pakai filter ObjectTypeIndex (anti-hang NtQueryObject) + fix ctypes 64-bit (GetCurrentProcess/CloseHandle). Reset+guard 150ms dibuang."
 }
