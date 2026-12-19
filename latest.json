@@ -2,8 +2,8 @@
   "version": "3.7",
   "rollout": false,
   "url": "https://github.com/arkadiaz/ropandz-release/releases/download/v3.7/ROPandz-v3.7-win64.zip",
-  "sha256": "4ea902d08e3bce7e94f1c4bd084fcf49915c546d66e4ce9c593757563d06668f",
-  "size": 449768567,
+  "sha256": "f5d76bcd37dcb32f6c178fd7b6e122b11ad43e67539e6d238c199eacdb476879",
+  "size": 449769084,
   "min_version": "3.0",
-  "notes": "v3.7: find_roblox_exe cek LOCALAPPDATA + di-resolve ulang tiap launch (cache basi setelah Roblox auto-update = client lama minta update = updater kill semua instance) + log path exe; cek Roblox luar tidak lagi menolak child/relaunch internal client kita."
+  "notes": "v3.7: find_roblox_exe cek LOCALAPPDATA + resolve ulang tiap launch + log path; cek Roblox luar tidak menolak child/relaunch internal client; build dari folder install yang di-update."
 }
