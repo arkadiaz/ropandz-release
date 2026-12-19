@@ -1,9 +1,9 @@
 {
-  "version": "3.4",
+  "version": "3.5",
   "rollout": false,
-  "url": "https://github.com/arkadiaz/ropandz-release/releases/download/v3.4/ROPandz-v3.4-win64.zip",
-  "sha256": "3856615bde72c83b4c90eb07e478ff443e788ce64d44a82079cc81434484fb03",
-  "size": 449755339,
+  "url": "https://github.com/arkadiaz/ropandz-release/releases/download/v3.5/ROPandz-v3.5-win64.zip",
+  "sha256": "0f28dcea15c8a4bc13fd925c55a16cbd01d578c40f0751ba4f20322827b83b6f",
+  "size": 449765937,
   "min_version": "3.0",
-  "notes": "Updater: manifest via GitHub API (raw kena cache CDN), banner Update tersedia + modal Yes/No + progress + sha256, guard mutex/RAM."
+  "notes": "Fix multi-instance: gerbangnya ROBLOX_singletonEvent (bukan mutex). Event ditutup di tiap client yang jalan (DuplicateHandle DUPLICATE_CLOSE_SOURCE); app cuma pegang mutex tanpa ownership. Launch ke-3 tidak lagi nimpa window akun lain."
 }
