@@ -1,9 +1,9 @@
 {
-  "version": "3.6",
+  "version": "3.7",
   "rollout": false,
-  "url": "https://github.com/arkadiaz/ropandz-release/releases/download/v3.6/ROPandz-v3.6-win64.zip",
-  "sha256": "f47be0d3397c648bad2e7b11c40687c7e157794fab6e9f96369323cfecfde93e",
-  "size": 449767520,
+  "url": "https://github.com/arkadiaz/ropandz-release/releases/download/v3.7/ROPandz-v3.7-win64.zip",
+  "sha256": "4ea902d08e3bce7e94f1c4bd084fcf49915c546d66e4ce9c593757563d06668f",
+  "size": 449768567,
   "min_version": "3.0",
-  "notes": "v3.6 multi-instance: app pegang ROBLOX_singletonMutex saja (event TIDAK dibuat app lagi) supaya handle event di client bisa benar-benar mati; close_singleton_event pakai filter ObjectTypeIndex (anti-hang NtQueryObject) + fix ctypes 64-bit (GetCurrentProcess/CloseHandle). Reset+guard 150ms dibuang."
+  "notes": "v3.7: find_roblox_exe cek LOCALAPPDATA + di-resolve ulang tiap launch (cache basi setelah Roblox auto-update = client lama minta update = updater kill semua instance) + log path exe; cek Roblox luar tidak lagi menolak child/relaunch internal client kita."
 }
