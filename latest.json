@@ -2,8 +2,8 @@
   "version": "3.9",
   "rollout": false,
   "url": "https://github.com/arkadiaz/ropandz-release/releases/download/v3.9/ROPandz-v3.9-win64.zip",
-  "sha256": "dd0fb11ecbddfa8f503c8a5ec9e16bb672e08303d9202cd032ae52dbf4cf6327",
-  "size": 449762177,
+  "sha256": "a00ed882cd237410fb086bda423fb4855eeacadaa59b83c29df999ba0ffee429",
+  "size": 450445167,
   "min_version": "3.0",
-  "notes": "v3.9 multi-instance DIPERBAIKI sesuai MultiRoblox: nama ROBLOX_singletonEvent diisi objek MUTEX (type collision) + ROBLOX_singletonMutex dipegang app; CreateEvent milik client gagal -> client jalan sendiri, tidak handoff/nimpa. Mekanisme tutup-handle di dalam client & watchdog dibuang (itu yang bikin client mati). Launch pakai -app + cwd folder versi. Lisensi: close dialog tanpa key = app keluar (bukan lanjut dashboard)."
+  "notes": "v3.9 fix stabilitas multi-instance: hold_singletons lock + _spawn_owner argtypes 64-bit + retry bersih saat konflik Event; watchdog RAM 2048MB + cooldown; _eco_max patuh cap_mode (hapus hard cap 6% paksa); _throttle_stop join + cek NTSTATUS; adopsi child RobloxPlayerBeta; _rejoin_loop thread-safe; _api_gate anti-CSRF."
 }
